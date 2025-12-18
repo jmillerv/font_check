@@ -1,7 +1,8 @@
-# Python Modules Boilerplate
+# Font Check
 
 ## Overview
-This Python module provides a simple functionality to add two numbers. It is designed to demonstrate how to structure a Python package for distribution via PyPI.
+This Python module takes a font and renders test text in several different strings and languages. The results are combined into an image and saved to
+disk for a user to compare the results. 
 
 ## Installation
 
